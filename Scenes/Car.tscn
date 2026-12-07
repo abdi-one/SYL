@@ -1,0 +1,205 @@
+[gd_scene format=3 uid="uid://c1vctceiox5gp"]
+
+[ext_resource type="Script" uid="uid://b5h2t5cprhm5m" path="res://Scripts/garage.gd" id="1_om1i1"]
+[ext_resource type="Texture2D" uid="uid://b4b4scxk3xlqy" path="res://Assets/Blue_SPORT_CLEAN_8D_000-sheet.png" id="2_4s5p8"]
+[ext_resource type="Texture2D" uid="uid://dubg1qhw2a0ii" path="res://Assets/dot2023_1024_1750_25.png" id="3_o205g"]
+[ext_resource type="Texture2D" uid="uid://dvp5j40y721os" path="res://Assets/dotpict_20231024_181006.png" id="4_uo4hy"]
+[ext_resource type="PackedScene" uid="uid://dvenmk5281rg3" path="res://Scenes/Interact_Bubble.tscn" id="5_qinvy"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ujsus"]
+texture = ExtResource("2_4s5p8")
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+16:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+16:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+14:3/0 = 0
+15:3/0 = 0
+16:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+16:4/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+16:5/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+14:7/0 = 0
+15:7/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+11:8/0 = 0
+13:8/0 = 0
+14:8/0 = 0
+15:8/0 = 0
+16:8/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+11:9/0 = 0
+13:9/0 = 0
+14:9/0 = 0
+15:9/0 = 0
+16:9/0 = 0
+17:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+9:10/0 = 0
+10:10/0 = 0
+11:10/0 = 0
+14:10/0 = 0
+15:10/0 = 0
+16:10/0 = 0
+17:10/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+15:11/0 = 0
+16:11/0 = 0
+17:11/0 = 0
+2:13/0 = 0
+3:13/0 = 0
+9:13/0 = 0
+10:13/0 = 0
+1:14/0 = 0
+2:14/0 = 0
+3:14/0 = 0
+4:14/0 = 0
+8:14/0 = 0
+9:14/0 = 0
+10:14/0 = 0
+11:14/0 = 0
+1:15/0 = 0
+2:15/0 = 0
+3:15/0 = 0
+4:15/0 = 0
+7:15/0 = 0
+8:15/0 = 0
+9:15/0 = 0
+10:15/0 = 0
+11:15/0 = 0
+1:16/0 = 0
+2:16/0 = 0
+3:16/0 = 0
+4:16/0 = 0
+7:16/0 = 0
+8:16/0 = 0
+9:16/0 = 0
+10:16/0 = 0
+2:17/0 = 0
+3:17/0 = 0
+4:17/0 = 0
+7:17/0 = 0
+8:17/0 = 0
+9:17/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_fif5o"]
+sources/0 = SubResource("TileSetAtlasSource_ujsus")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ci6hu"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_e1atf"]
+texture = ExtResource("3_o205g")
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_cewjx"]
+sources/0 = SubResource("TileSetAtlasSource_e1atf")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7iea3"]
+texture = ExtResource("4_uo4hy")
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_56b3i"]
+sources/0 = SubResource("TileSetAtlasSource_7iea3")
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mloed"]
+radius = 75.16648
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=708046268]
+script = ExtResource("1_om1i1")
+
+[node name="Garage" type="TileMap" parent="." unique_id=1670712025]
+scale = Vector2(2, 2)
+tile_set = SubResource("TileSet_fif5o")
+format = 2
+layer_0/tile_data = PackedInt32Array(655391, 851968, 8, 720927, 851968, 9, 589856, 917504, 7, 655392, 917504, 8, 720928, 917504, 9, 786464, 917504, 10, 589857, 983040, 7, 655393, 983040, 8, 720929, 983040, 9, 786465, 983040, 10, 852001, 983040, 11, 655394, 1048576, 8, 720930, 1048576, 9, 786466, 1048576, 10, 852002, 1048576, 11, 720931, 1114112, 9, 786467, 1114112, 10, 852003, 1114112, 11)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1983853608]
+shape = SubResource("RectangleShape2D_ci6hu")
+
+[node name="Tyres" type="TileMap" parent="." unique_id=2099203963]
+scale = Vector2(3, 3)
+tile_set = SubResource("TileSet_cewjx")
+format = 2
+layer_0/tile_data = PackedInt32Array(65558, 0, 0, 65559, 0, 0)
+
+[node name="Tyres Front" type="TileMap" parent="." unique_id=2046882575]
+scale = Vector2(3, 3)
+tile_set = SubResource("TileSet_56b3i")
+format = 2
+layer_0/tile_data = PackedInt32Array(22, 0, 0, 23, 0, 0)
+
+[node name="InteractBubble" parent="." unique_id=615383705 instance=ExtResource("5_qinvy")]
+interact_name = "Unlock Car"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractBubble" unique_id=1552237606]
+position = Vector2(1078, 358)
+shape = SubResource("CircleShape2D_mloed")

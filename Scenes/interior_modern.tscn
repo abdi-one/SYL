@@ -1,19 +1,19 @@
 [gd_scene format=3 uid="uid://bhjrmwbkpi44e"]
 
+[ext_resource type="Script" uid="uid://c1xgid10hiq3c" path="res://Scripts/sound.gd" id="1_25yba"]
 [ext_resource type="Texture2D" uid="uid://ca5u6pbi8hxhi" path="res://Assets/housetileset.png" id="1_77pjw"]
 [ext_resource type="Texture2D" uid="uid://dm14a1y6ifk2s" path="res://Assets/kitchen_v1.png" id="2_hbrpn"]
 [ext_resource type="Texture2D" uid="uid://b0ixk1721dt7m" path="res://Assets/Interior.png" id="2_mlujm"]
-[ext_resource type="Texture2D" uid="uid://b4b4scxk3xlqy" path="res://Assets/Blue_SPORT_CLEAN_8D_000-sheet.png" id="3_tvo7e"]
-[ext_resource type="Texture2D" uid="uid://dubg1qhw2a0ii" path="res://Assets/dot2023_1024_1750_25.png" id="5_lbo5m"]
-[ext_resource type="Texture2D" uid="uid://dsff1wk3vs5dr" path="res://Assets/0-Tileset.png" id="5_t34lk"]
+[ext_resource type="PackedScene" uid="uid://bjfgssh4wruty" path="res://Scenes/Garage.tscn" id="4_lbo5m"]
+[ext_resource type="PackedScene" uid="uid://4fni5iugvave" path="res://Scenes/Computer.tscn" id="5_lbo5m"]
 [ext_resource type="Texture2D" uid="uid://c4vo8l7uij6g2" path="res://Assets/fixtures_BA.png" id="6_7geqc"]
-[ext_resource type="Texture2D" uid="uid://dvp5j40y721os" path="res://Assets/dotpict_20231024_181006.png" id="6_25yba"]
 [ext_resource type="Texture2D" uid="uid://g7cnavk43gen" path="res://Assets/textiles_BA.png" id="7_5ogm2"]
 [ext_resource type="Texture2D" uid="uid://bgio2roku01dn" path="res://Assets/cabinets_BA.png" id="8_6nf5w"]
 [ext_resource type="Texture2D" uid="uid://do8bj31ypq4lh" path="res://Assets/TopDownHouse_FurnitureState2.png" id="9_5ogm2"]
 [ext_resource type="Texture2D" uid="uid://cbut74wpf4ts7" path="res://Assets/Door 9.png" id="10_6nf5w"]
 [ext_resource type="Texture2D" uid="uid://ctl3iqtdhxllj" path="res://Assets/home_pack.png" id="11_2chal"]
 [ext_resource type="PackedScene" uid="uid://dg8ltycvpbege" path="res://Scenes/player.tscn" id="14_25yba"]
+[ext_resource type="AudioStream" uid="uid://j71a4yabgqmr" path="res://Audio/test.wav" id="14_yhbyn"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_f0818"]
 texture = ExtResource("1_77pjw")
@@ -2199,342 +2199,6 @@ texture = ExtResource("2_mlujm")
 [sub_resource type="TileSet" id="TileSet_77pjw"]
 sources/0 = SubResource("TileSetAtlasSource_mlujm")
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tptsf"]
-texture = ExtResource("3_tvo7e")
-7:1/0 = 0
-8:1/0 = 0
-9:1/0 = 0
-14:1/0 = 0
-15:1/0 = 0
-16:1/0 = 0
-0:2/0 = 0
-1:2/0 = 0
-2:2/0 = 0
-3:2/0 = 0
-4:2/0 = 0
-5:2/0 = 0
-7:2/0 = 0
-8:2/0 = 0
-9:2/0 = 0
-10:2/0 = 0
-14:2/0 = 0
-15:2/0 = 0
-16:2/0 = 0
-0:3/0 = 0
-1:3/0 = 0
-2:3/0 = 0
-3:3/0 = 0
-4:3/0 = 0
-5:3/0 = 0
-7:3/0 = 0
-8:3/0 = 0
-9:3/0 = 0
-10:3/0 = 0
-11:3/0 = 0
-14:3/0 = 0
-15:3/0 = 0
-16:3/0 = 0
-0:4/0 = 0
-1:4/0 = 0
-2:4/0 = 0
-3:4/0 = 0
-4:4/0 = 0
-5:4/0 = 0
-8:4/0 = 0
-9:4/0 = 0
-10:4/0 = 0
-11:4/0 = 0
-14:4/0 = 0
-15:4/0 = 0
-16:4/0 = 0
-9:5/0 = 0
-10:5/0 = 0
-11:5/0 = 0
-14:5/0 = 0
-15:5/0 = 0
-16:5/0 = 0
-3:7/0 = 0
-4:7/0 = 0
-14:7/0 = 0
-15:7/0 = 0
-2:8/0 = 0
-3:8/0 = 0
-4:8/0 = 0
-5:8/0 = 0
-6:8/0 = 0
-7:8/0 = 0
-8:8/0 = 0
-9:8/0 = 0
-10:8/0 = 0
-11:8/0 = 0
-13:8/0 = 0
-14:8/0 = 0
-15:8/0 = 0
-16:8/0 = 0
-1:9/0 = 0
-2:9/0 = 0
-3:9/0 = 0
-4:9/0 = 0
-5:9/0 = 0
-6:9/0 = 0
-7:9/0 = 0
-8:9/0 = 0
-9:9/0 = 0
-10:9/0 = 0
-11:9/0 = 0
-13:9/0 = 0
-14:9/0 = 0
-15:9/0 = 0
-16:9/0 = 0
-17:9/0 = 0
-0:10/0 = 0
-1:10/0 = 0
-2:10/0 = 0
-3:10/0 = 0
-4:10/0 = 0
-6:10/0 = 0
-7:10/0 = 0
-8:10/0 = 0
-9:10/0 = 0
-10:10/0 = 0
-11:10/0 = 0
-14:10/0 = 0
-15:10/0 = 0
-16:10/0 = 0
-17:10/0 = 0
-1:11/0 = 0
-2:11/0 = 0
-3:11/0 = 0
-15:11/0 = 0
-16:11/0 = 0
-17:11/0 = 0
-2:13/0 = 0
-3:13/0 = 0
-9:13/0 = 0
-10:13/0 = 0
-1:14/0 = 0
-2:14/0 = 0
-3:14/0 = 0
-4:14/0 = 0
-8:14/0 = 0
-9:14/0 = 0
-10:14/0 = 0
-11:14/0 = 0
-1:15/0 = 0
-2:15/0 = 0
-3:15/0 = 0
-4:15/0 = 0
-7:15/0 = 0
-8:15/0 = 0
-9:15/0 = 0
-10:15/0 = 0
-11:15/0 = 0
-1:16/0 = 0
-2:16/0 = 0
-3:16/0 = 0
-4:16/0 = 0
-7:16/0 = 0
-8:16/0 = 0
-9:16/0 = 0
-10:16/0 = 0
-2:17/0 = 0
-3:17/0 = 0
-4:17/0 = 0
-7:17/0 = 0
-8:17/0 = 0
-9:17/0 = 0
-
-[sub_resource type="TileSet" id="TileSet_wp1l3"]
-sources/0 = SubResource("TileSetAtlasSource_tptsf")
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_a6mk6"]
-texture = ExtResource("5_lbo5m")
-0:0/0 = 0
-
-[sub_resource type="TileSet" id="TileSet_yhbyn"]
-sources/0 = SubResource("TileSetAtlasSource_a6mk6")
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rj0e8"]
-texture = ExtResource("6_25yba")
-0:0/0 = 0
-
-[sub_resource type="TileSet" id="TileSet_e5fxa"]
-sources/0 = SubResource("TileSetAtlasSource_rj0e8")
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6nf5w"]
-texture = ExtResource("5_t34lk")
-0:0/0 = 0
-1:0/0 = 0
-2:0/0 = 0
-3:0/0 = 0
-4:0/0 = 0
-5:0/0 = 0
-6:0/0 = 0
-7:0/0 = 0
-8:0/0 = 0
-9:0/0 = 0
-10:0/0 = 0
-11:0/0 = 0
-12:0/0 = 0
-13:0/0 = 0
-0:1/0 = 0
-1:1/0 = 0
-2:1/0 = 0
-3:1/0 = 0
-4:1/0 = 0
-5:1/0 = 0
-6:1/0 = 0
-7:1/0 = 0
-8:1/0 = 0
-9:1/0 = 0
-10:1/0 = 0
-11:1/0 = 0
-12:1/0 = 0
-13:1/0 = 0
-0:2/0 = 0
-1:2/0 = 0
-2:2/0 = 0
-3:2/0 = 0
-4:2/0 = 0
-5:2/0 = 0
-6:2/0 = 0
-7:2/0 = 0
-8:2/0 = 0
-9:2/0 = 0
-10:2/0 = 0
-11:2/0 = 0
-12:2/0 = 0
-13:2/0 = 0
-0:3/0 = 0
-1:3/0 = 0
-2:3/0 = 0
-3:3/0 = 0
-4:3/0 = 0
-5:3/0 = 0
-6:3/0 = 0
-7:3/0 = 0
-8:3/0 = 0
-9:3/0 = 0
-10:3/0 = 0
-11:3/0 = 0
-12:3/0 = 0
-13:3/0 = 0
-0:4/0 = 0
-1:4/0 = 0
-2:4/0 = 0
-3:4/0 = 0
-4:4/0 = 0
-5:4/0 = 0
-6:4/0 = 0
-7:4/0 = 0
-8:4/0 = 0
-9:4/0 = 0
-10:4/0 = 0
-11:4/0 = 0
-12:4/0 = 0
-13:4/0 = 0
-0:5/0 = 0
-1:5/0 = 0
-2:5/0 = 0
-3:5/0 = 0
-4:5/0 = 0
-5:5/0 = 0
-6:5/0 = 0
-7:5/0 = 0
-8:5/0 = 0
-9:5/0 = 0
-10:5/0 = 0
-11:5/0 = 0
-12:5/0 = 0
-13:5/0 = 0
-0:6/0 = 0
-1:6/0 = 0
-2:6/0 = 0
-3:6/0 = 0
-4:6/0 = 0
-5:6/0 = 0
-6:6/0 = 0
-7:6/0 = 0
-8:6/0 = 0
-9:6/0 = 0
-10:6/0 = 0
-11:6/0 = 0
-12:6/0 = 0
-13:6/0 = 0
-0:7/0 = 0
-1:7/0 = 0
-2:7/0 = 0
-3:7/0 = 0
-4:7/0 = 0
-5:7/0 = 0
-6:7/0 = 0
-7:7/0 = 0
-8:7/0 = 0
-9:7/0 = 0
-10:7/0 = 0
-11:7/0 = 0
-12:7/0 = 0
-13:7/0 = 0
-0:8/0 = 0
-1:8/0 = 0
-2:8/0 = 0
-3:8/0 = 0
-4:8/0 = 0
-5:8/0 = 0
-6:8/0 = 0
-7:8/0 = 0
-8:8/0 = 0
-9:8/0 = 0
-10:8/0 = 0
-11:8/0 = 0
-12:8/0 = 0
-13:8/0 = 0
-0:9/0 = 0
-1:9/0 = 0
-2:9/0 = 0
-3:9/0 = 0
-4:9/0 = 0
-5:9/0 = 0
-6:9/0 = 0
-7:9/0 = 0
-8:9/0 = 0
-9:9/0 = 0
-10:9/0 = 0
-11:9/0 = 0
-12:9/0 = 0
-13:9/0 = 0
-0:10/0 = 0
-1:10/0 = 0
-2:10/0 = 0
-3:10/0 = 0
-4:10/0 = 0
-5:10/0 = 0
-6:10/0 = 0
-7:10/0 = 0
-8:10/0 = 0
-9:10/0 = 0
-10:10/0 = 0
-11:10/0 = 0
-12:10/0 = 0
-13:10/0 = 0
-0:11/0 = 0
-1:11/0 = 0
-2:11/0 = 0
-3:11/0 = 0
-4:11/0 = 0
-5:11/0 = 0
-6:11/0 = 0
-7:11/0 = 0
-8:11/0 = 0
-9:11/0 = 0
-10:11/0 = 0
-11:11/0 = 0
-12:11/0 = 0
-13:11/0 = 0
-
-[sub_resource type="TileSet" id="TileSet_5ogm2"]
-sources/0 = SubResource("TileSetAtlasSource_6nf5w")
-
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5ogm2"]
 texture = ExtResource("6_7geqc")
 7:0/0 = 0
@@ -3290,6 +2954,7 @@ texture = ExtResource("11_2chal")
 sources/0 = SubResource("TileSetAtlasSource_e7w1o")
 
 [node name="Interior Modern" type="Node2D" unique_id=1202357163]
+script = ExtResource("1_25yba")
 
 [node name="Floor" type="TileMap" parent="." unique_id=1546702209]
 tile_set = SubResource("TileSet_50406")
@@ -3314,28 +2979,9 @@ tile_set = SubResource("TileSet_77pjw")
 format = 2
 layer_0/tile_data = PackedInt32Array(65545, 196608, 0, 131081, 196608, 1, 196617, 196608, 2, 65546, 262144, 0, 131082, 262144, 1, 196618, 262144, 2, 786439, 0, 19, 851975, 0, 20, 720904, 65536, 18, 786440, 65536, 19, 851976, 65536, 20, 917512, 65536, 21, 655369, 131072, 17, 720905, 196608, 19, 786441, 196608, 19, 851977, 196608, 19, 917513, 131072, 21, 983049, 131072, 22, 655370, 196608, 17, 720906, 196608, 19, 786442, 196608, 19, 851978, 196608, 19, 917514, 196608, 21, 983050, 196608, 22, 655371, 262144, 17, 720907, 196608, 19, 786443, 196608, 19, 851979, 196608, 19, 917515, 262144, 21, 983051, 262144, 22, 720908, 327680, 18, 786444, 196608, 19, 851980, 196608, 19, 917516, 327680, 21, 786445, 393216, 19, 851981, 393216, 20, 1048579, 524288, 1610612752, 983043, 589824, 1610612752, 1048580, 524288, 1610612753, 983044, 589824, 1610612753, 1048581, 524288, 1610612752, 983045, 589824, 1610612752, 1048578, 524288, 1610612752, 983042, 589824, 1610612752, 1048582, 524288, 1610612752, 983046, 589824, 1610612752, 1048583, 524288, 1610612753, 983047, 589824, 1610612753, 720917, 524288, 19, 786453, 524288, 20, 851989, 524288, 21, 655382, 589824, 18, 720918, 589824, 19, 786454, 589824, 20, 851990, 589824, 21, 917526, 589824, 22, 655383, 655360, 18, 720919, 655360, 19, 786455, 655360, 20, 851991, 655360, 21, 917527, 655360, 22, 720920, 720896, 19, 786456, 720896, 20, 851992, 720896, 21, 720916, 458752, 19, 786452, 458752, 20, 851988, 458752, 21, 655381, 524288, 18, 917525, 524288, 22)
 
-[node name="Garage" type="TileMap" parent="." unique_id=652796355]
-scale = Vector2(2, 2)
-tile_set = SubResource("TileSet_wp1l3")
-format = 2
-layer_0/tile_data = PackedInt32Array(655391, 851968, 8, 720927, 851968, 9, 589856, 917504, 7, 655392, 917504, 8, 720928, 917504, 9, 786464, 917504, 10, 589857, 983040, 7, 655393, 983040, 8, 720929, 983040, 9, 786465, 983040, 10, 852001, 983040, 11, 655394, 1048576, 8, 720930, 1048576, 9, 786466, 1048576, 10, 852002, 1048576, 11, 720931, 1114112, 9, 786467, 1114112, 10, 852003, 1114112, 11)
+[node name="Garage" parent="." unique_id=703142897 instance=ExtResource("4_lbo5m")]
 
-[node name="Tyres" type="TileMap" parent="Garage" unique_id=400919659]
-scale = Vector2(1.5, 1.5)
-tile_set = SubResource("TileSet_yhbyn")
-format = 2
-layer_0/tile_data = PackedInt32Array(65558, 0, 0, 65559, 0, 0)
-
-[node name="Tyres Front" type="TileMap" parent="Garage/Tyres" unique_id=1662355169]
-tile_set = SubResource("TileSet_e5fxa")
-format = 2
-layer_0/tile_data = PackedInt32Array(22, 0, 0, 23, 0, 0)
-
-[node name="Computer" type="TileMap" parent="." unique_id=1130009409]
-scale = Vector2(2, 2)
-tile_set = SubResource("TileSet_5ogm2")
-format = 2
-layer_0/tile_data = PackedInt32Array(65549, 262144, 4, 131085, 262144, 5, 65550, 327680, 4, 131086, 327680, 5)
+[node name="Computer" parent="." unique_id=1252537147 instance=ExtResource("5_lbo5m")]
 
 [node name="Toilet" type="TileMap" parent="." unique_id=497935974]
 scale = Vector2(2, 2)
@@ -3382,7 +3028,6 @@ position = Vector2(370, 69)
 scale = Vector2(1, 1)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=641853120]
-zoom = Vector2(2, 2)
 
 [node name="collisions" type="StaticBody2D" parent="." unique_id=16994477]
 
@@ -3442,3 +3087,13 @@ polygon = PackedVector2Array(1152, 96, 1056, 96, 1056, 51, 1153, 51)
 
 [node name="Sofa" type="CollisionPolygon2D" parent="collisions" unique_id=953243954]
 polygon = PackedVector2Array(704, 377, 704, 440, 745, 440, 746, 413, 719, 412, 719, 351, 745, 351, 745, 337, 720, 337, 716, 330, 710, 330, 706, 334, 704, 344)
+
+[node name="car" type="AudioStreamPlayer2D" parent="." unique_id=1786017763]
+position = Vector2(1082, 353)
+stream = ExtResource("14_yhbyn")
+max_distance = 150.0
+
+[node name="Ksink" type="AudioStreamPlayer2D" parent="." unique_id=1092366182]
+position = Vector2(736, 77)
+stream = ExtResource("14_yhbyn")
+max_distance = 20.0

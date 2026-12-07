@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dvenmk5281rg3"]
+
+[ext_resource type="Script" uid="uid://uq45dhkmrpd7" path="res://Scripts/Interact/interact_bubble.gd" id="1_hqned"]
+
+[node name="InteractBubble" type="Area2D" unique_id=615383705]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("1_hqned")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

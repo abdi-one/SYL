@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://d076qll04l05w"]
+
+[ext_resource type="Script" uid="uid://tkto1un86skf" path="res://Scripts/Interact/interaction_system.gd" id="1_1niys"]
+[ext_resource type="FontFile" uid="uid://dipnhibhxryj" path="res://Fonts/LiberationSerif-Bold.ttf" id="1_f0wey"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hqned"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_53exy"]
+font = ExtResource("1_f0wey")
+font_size = 12
+outline_size = 3
+outline_color = Color(0.31014088, 0.07314644, 0.74609375, 1)
+
+[node name="InteractionSystem" type="Node2D" unique_id=517566695]
+script = ExtResource("1_1niys")
+
+[node name="InteractArea" type="Area2D" parent="." unique_id=852793817]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractArea" unique_id=1709596258]
+shape = SubResource("CircleShape2D_hqned")
+
+[node name="InteractionText" type="Label" parent="." unique_id=1712843815]
+z_index = 10
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -49.0
+offset_right = 20.0
+offset_bottom = -26.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_f0wey")
+text = "[E]"
+label_settings = SubResource("LabelSettings_53exy")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="area_entered" from="InteractArea" to="." method="_on_interact_area_area_entered"]
+[connection signal="area_exited" from="InteractArea" to="." method="_on_interact_area_area_exited"]

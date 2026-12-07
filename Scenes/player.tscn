@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://cvce1hx4hsasp" path="res://Player/Scripts/Player.cs" id="1_cvnsp"]
 [ext_resource type="Texture2D" uid="uid://cdgqyh0o16ugh" path="res://Player/Assets/Player.png" id="1_v0iea"]
 [ext_resource type="Script" uid="uid://d35ru6diccub1" path="res://Player/Scripts/Animations.cs" id="3_6t5aa"]
+[ext_resource type="PackedScene" uid="uid://dvenmk5281rg3" path="res://Scenes/Interact_Bubble.tscn" id="4_vgqql"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_25yba"]
 atlas = ExtResource("1_v0iea")
@@ -292,18 +293,28 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_25yba"]
 radius = 14.229453
 
-[node name="Player" type="CharacterBody2D" unique_id=1108960449]
+[sub_resource type="CircleShape2D" id="CircleShape2D_hqned"]
+radius = 62.597923
+
+[node name="Player" type="CharacterBody2D" unique_id=1108960449 groups=["player"]]
 scale = Vector2(2, 2)
+collision_layer = 2
 script = ExtResource("1_cvnsp")
 
 [node name="Animations" type="AnimatedSprite2D" parent="." unique_id=369224302]
 scale = Vector2(3, 3)
 sprite_frames = SubResource("SpriteFrames_lbo5m")
 animation = &"idle_D"
-frame_progress = 0.8446309
+frame_progress = 0.07699985
 script = ExtResource("3_6t5aa")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=627211220]
 position = Vector2(0, 7.5)
 scale = Vector2(1.0247226, 1)
 shape = SubResource("CircleShape2D_25yba")
+
+[node name="InteractBubble" parent="." unique_id=615383705 instance=ExtResource("4_vgqql")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractBubble" unique_id=490697473]
+position = Vector2(0, -0.5)
+shape = SubResource("CircleShape2D_hqned")
