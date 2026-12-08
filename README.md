@@ -7,8 +7,11 @@ Textures currently from itch.io (will be replaced)
 
 
 movement = WASD
-mute = M
+
+mute = M 
+
 quit = Q or ESC
+
 interact = E
 
 
