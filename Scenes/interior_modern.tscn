@@ -12,8 +12,20 @@
 [ext_resource type="Texture2D" uid="uid://do8bj31ypq4lh" path="res://Assets/TopDownHouse_FurnitureState2.png" id="9_5ogm2"]
 [ext_resource type="Texture2D" uid="uid://cbut74wpf4ts7" path="res://Assets/Door 9.png" id="10_6nf5w"]
 [ext_resource type="Texture2D" uid="uid://ctl3iqtdhxllj" path="res://Assets/home_pack.png" id="11_2chal"]
+[ext_resource type="AudioStream" uid="uid://d3satp58hpsal" path="res://Audio/Car_Lock_Sound_Effect__Free_Sound_Clips__Car_Sounds.ogg" id="14_0tjdg"]
 [ext_resource type="PackedScene" uid="uid://dg8ltycvpbege" path="res://Scenes/player.tscn" id="14_25yba"]
-[ext_resource type="AudioStream" uid="uid://j71a4yabgqmr" path="res://Audio/test.wav" id="14_yhbyn"]
+[ext_resource type="AudioStream" uid="uid://vqcyj1e02587" path="res://Audio/Sink_running_sound_effect_-_High_Quality.mp3" id="15_e5fxa"]
+[ext_resource type="AudioStream" uid="uid://mgdwscrqhexr" path="res://Audio/Old_90s_PC_boot_sequence_4K.mp3" id="15_yhbyn"]
+[ext_resource type="AudioStream" uid="uid://bbe03ya2ito7p" path="res://Audio/Snoring_Sound_Effects__Realistic_Sleeping_Heavy__Funny_Snores.mp3" id="16_a6mk6"]
+[ext_resource type="AudioStream" uid="uid://j2hq2lpwsm77" path="res://Audio/Toilet_Flush_Sound_Effect_-_High_Quality_Flushing.mp3" id="16_e7w1o"]
+[ext_resource type="AudioStream" uid="uid://cx3dpdrtkd548" path="res://Audio/Shower_Sound_Effect.mp3" id="17_mks27"]
+[ext_resource type="AudioStream" uid="uid://co21t0chudk88" path="res://Audio/Cupboard_Door___Sound_Effect.ogg" id="18_0tjdg"]
+[ext_resource type="AudioStream" uid="uid://xf30rsy43r87" path="res://Audio/TV_sound_Sound_effect_turning_on_the_TV_switching_channels.mp3" id="20_3k0cc"]
+[ext_resource type="AudioStream" uid="uid://3f1a73u3qtqf" path="res://Audio/Gas_stove_Sound_Effect.mp3" id="21_oxs1b"]
+[ext_resource type="AudioStream" uid="uid://6kn82sfif3xk" path="res://Audio/fridge_humming_-_sound_effect.mp3" id="22_0tjdg"]
+[ext_resource type="AudioStream" uid="uid://drcdugfkixair" path="res://Audio/Opening_and_closing_fridge_door_-_Free_Download_High_Quality_Sound_Effects.mp3" id="23_mks27"]
+[ext_resource type="FontFile" uid="uid://dipnhibhxryj" path="res://Fonts/LiberationSerif-Bold.ttf" id="25_mks27"]
+[ext_resource type="AudioStream" uid="uid://ds5vse4q20kry" path="res://Audio/ost/ost2.wav" id="26_ye5un"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_f0818"]
 texture = ExtResource("1_77pjw")
@@ -3023,12 +3035,6 @@ tile_set = SubResource("TileSet_rj0e8")
 format = 2
 layer_0/tile_data = PackedInt32Array(720924, 327680, 1342177288, 786460, 393216, 1342177288, 720923, 327680, 1342177289, 786459, 393216, 1342177289, 851996, 0, 1342177288, 851995, 0, 1342177289)
 
-[node name="Player" parent="." unique_id=1108960449 instance=ExtResource("14_25yba")]
-position = Vector2(370, 69)
-scale = Vector2(1, 1)
-
-[node name="Camera2D" type="Camera2D" parent="Player" unique_id=641853120]
-
 [node name="collisions" type="StaticBody2D" parent="." unique_id=16994477]
 
 [node name="Bottom Left Collisions" type="CollisionPolygon2D" parent="collisions" unique_id=1669498663]
@@ -3090,10 +3096,209 @@ polygon = PackedVector2Array(704, 377, 704, 440, 745, 440, 746, 413, 719, 412, 7
 
 [node name="car" type="AudioStreamPlayer2D" parent="." unique_id=1786017763]
 position = Vector2(1082, 353)
-stream = ExtResource("14_yhbyn")
+stream = ExtResource("14_0tjdg")
 max_distance = 150.0
 
 [node name="Ksink" type="AudioStreamPlayer2D" parent="." unique_id=1092366182]
 position = Vector2(736, 77)
-stream = ExtResource("14_yhbyn")
+stream = ExtResource("15_e5fxa")
 max_distance = 20.0
+
+[node name="Tsink" type="AudioStreamPlayer2D" parent="." unique_id=722189020]
+position = Vector2(237, 209)
+stream = ExtResource("15_e5fxa")
+max_distance = 40.0
+
+[node name="Toylet" type="AudioStreamPlayer2D" parent="." unique_id=1563354647]
+position = Vector2(224, 84)
+stream = ExtResource("16_e7w1o")
+max_distance = 20.0
+
+[node name="Shower" type="AudioStreamPlayer2D" parent="." unique_id=1989151205]
+position = Vector2(57, 163)
+stream = ExtResource("17_mks27")
+max_distance = 60.0
+
+[node name="cabi" type="AudioStreamPlayer2D" parent="." unique_id=695553634]
+position = Vector2(53, 512)
+stream = ExtResource("18_0tjdg")
+max_distance = 60.0
+
+[node name="PC" type="AudioStreamPlayer2D" parent="." unique_id=148223358]
+position = Vector2(453, 87)
+stream = ExtResource("15_yhbyn")
+max_distance = 40.0
+
+[node name="sleep" type="AudioStreamPlayer2D" parent="." unique_id=1773540507]
+position = Vector2(316, 75)
+stream = ExtResource("16_a6mk6")
+volume_db = -14.182
+max_distance = 20.0
+
+[node name="Tele" type="AudioStreamPlayer2D" parent="." unique_id=290323373]
+position = Vector2(809, 395)
+stream = ExtResource("20_3k0cc")
+max_distance = 100.0
+
+[node name="stove" type="AudioStreamPlayer2D" parent="." unique_id=155657664]
+position = Vector2(831, 77)
+stream = ExtResource("21_oxs1b")
+max_distance = 40.0
+
+[node name="fridgeOne" type="AudioStreamPlayer2D" parent="." unique_id=1291095384]
+position = Vector2(638, 74)
+stream = ExtResource("22_0tjdg")
+max_distance = 40.0
+
+[node name="fridgeTwo" type="AudioStreamPlayer2D" parent="." unique_id=1805806602]
+position = Vector2(638, 74)
+stream = ExtResource("23_mks27")
+max_distance = 40.0
+
+[node name="Label" type="Label" parent="." unique_id=2006968566]
+offset_left = 2.0
+offset_top = 460.0
+offset_right = 24.0
+offset_bottom = 479.0
+rotation = -0.40432906
+theme_override_fonts/font = ExtResource("25_mks27")
+text = "[E]"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=651913082]
+offset_left = 484.00003
+offset_top = 41.0
+offset_right = 506.00003
+offset_bottom = 60.0
+rotation = 0.07087302
+theme_override_fonts/font = ExtResource("25_mks27")
+text = "[E]"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="." unique_id=1740961979]
+offset_left = 306.99997
+offset_top = 30.999996
+offset_right = 328.99997
+offset_bottom = 49.999996
+rotation = 0.07087302
+theme_override_fonts/font = ExtResource("25_mks27")
+text = "[E]"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="." unique_id=1014958310]
+offset_left = 214.0
+offset_top = 12.0
+offset_right = 236.0
+offset_bottom = 31.0
+rotation = 0.07087302
+theme_override_fonts/font = ExtResource("25_mks27")
+text = "[E]"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label7" type="Label" parent="." unique_id=1039904766]
+offset_left = 799.0
+offset_top = 381.0
+offset_right = 821.0
+offset_bottom = 400.0
+rotation = 0.07087302
+theme_override_fonts/font = ExtResource("25_mks27")
+text = "[E]"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="." unique_id=432097601]
+offset_left = 259.0
+offset_top = 203.0
+offset_right = 281.0
+offset_bottom = 222.0
+rotation = 0.07087302
+theme_override_fonts/font = ExtResource("25_mks27")
+text = "[E]"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="." unique_id=791604075]
+offset_left = 50.0
+offset_top = 121.0
+offset_right = 72.0
+offset_bottom = 140.0
+rotation = -0.6297217
+theme_override_colors/font_color = Color(0, 0.5625, 0.08118564, 1)
+theme_override_fonts/font = ExtResource("25_mks27")
+text = "[E]"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label8" type="Label" parent="." unique_id=917793127]
+offset_left = 624.0
+offset_top = 53.0
+offset_right = 646.0
+offset_bottom = 72.0
+rotation = -0.6297217
+theme_override_colors/font_color = Color(0, 0.5625, 0.08118564, 1)
+theme_override_fonts/font = ExtResource("25_mks27")
+text = "[E]"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label9" type="Label" parent="." unique_id=470211011]
+offset_left = 767.0
+offset_top = 43.0
+offset_right = 789.0
+offset_bottom = 62.0
+rotation = -0.6297217
+theme_override_colors/font_color = Color(0, 0.5625, 0.08118564, 1)
+theme_override_fonts/font = ExtResource("25_mks27")
+text = "[E]"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label10" type="Label" parent="." unique_id=685132653]
+offset_left = 868.0
+offset_top = 44.0
+offset_right = 890.0
+offset_bottom = 63.0
+rotation = -0.6297217
+theme_override_colors/font_color = Color(0, 0.5625, 0.08118564, 1)
+theme_override_fonts/font = ExtResource("25_mks27")
+text = "[E]"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label11" type="Label" parent="." unique_id=331899614]
+offset_left = 1089.0
+offset_top = 444.0
+offset_right = 1111.0
+offset_bottom = 463.0
+rotation = -0.6297217
+theme_override_colors/font_color = Color(0.9979998, 1, 0.9650614, 1)
+theme_override_fonts/font = ExtResource("25_mks27")
+text = "[E]"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Player" parent="." unique_id=1108960449 instance=ExtResource("14_25yba")]
+position = Vector2(336, 406)
+scale = Vector2(1, 1)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=641853120]
+zoom = Vector2(1.5, 1.5)
+
+[node name="2030 switch" type="Button" parent="Player" unique_id=1383567039]
+offset_left = 339.0
+offset_top = -216.0
+offset_right = 384.0
+offset_bottom = -185.0
+text = "2026"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=363935267]
+stream = ExtResource("26_ye5un")
+volume_db = -5.0
+autoplay = true
+
+[connection signal="pressed" from="Player/2030 switch" to="." method="_on__switch_pressed"]
+[connection signal="finished" from="AudioStreamPlayer" to="." method="_on_audio_stream_player_finished"]
